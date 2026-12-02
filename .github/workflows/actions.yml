@@ -7,5 +7,6 @@ on:
 jobs:
   build-dist:
     uses: atsushieno/aap-juce/.github/workflows/build-dist-with-cmake.yml@main
+    secrets: inherit
     with:
       host-tools: faust git-lfs
